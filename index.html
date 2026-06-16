@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Irha Awan 🩵</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+overflow:hidden;
+height:100vh;
+background:linear-gradient(-45deg,#87ceeb,#bdefff,#dff7ff,#9fe2ff);
+background-size:400% 400%;
+animation:bg 15s ease infinite;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.slide{
+display:none;
+position:absolute;
+width:100%;
+height:100%;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:30px;
+text-align:center;
+animation:fade 1s;
+}
+
+.active{
+display:flex;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.card{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(20px);
+padding:45px;
+border-radius:30px;
+max-width:850px;
+box-shadow:0 0 35px rgba(255,255,255,.5);
+color:white;
+}
+
+h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+p{
+font-size:23px;
+line-height:1.9;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:40px;
+font-size:18px;
+cursor:pointer;
+background:white;
+color:#5caee8;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.heart{
+position:absolute;
+font-size:22px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-10vh);
+opacity:0;
+}
+}
+
+#noBtn{
+position:absolute;
+}
+
+</style>
+</head>
+<body>
+
+<!-- Slide 1 -->
+
+<div class="slide active">
+<div class="card">
+
+<h1>💌 For Irha Awan 🩵</h1>
+
+<p>
+
+Hey Irha...
+
+I just wanted to tell you a few things
+that I don't say often enough.
+
+</p>
+
+<button onclick="nextSlide()">
+Open 🩵
+</button>
+
+</div>
+</div>
+
+<!-- Slide 2 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🌷 Our Story</h1>
+
+<p>
+
+Who would've thought that someone I met online
+would become so important to me?
+
+Honestly...
+
+I'm really grateful that our paths crossed.
+
+</p>
+
+<button onclick="nextSlide()">
+Continue ✨
+</button>
+
+</div>
+</div>
+
+<!-- Slide 3 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>😊 Your Smile</h1>
+
+<p>
+
+I don't know if you realize it,
+
+but your smile has a way of making things feel lighter.
+
+It's one of those little things that stays in my mind.
+
+</p>
+
+<button onclick="nextSlide()">
+Next 🌸
+</button>
+
+</div>
+</div>
+
+<!-- Slide 4 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🌙 Your Presence</h1>
+
+<p>
+
+Talking to you somehow makes an ordinary day feel better.
+
+And some of my favorite moments are simply the moments spent talking to you.
+
+</p>
+
+<button onclick="nextSlide()">
+Continue 🩵
+</button>
+
+</div>
+</div>
+
+<!-- Slide 5 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>💖 What I Admire</h1>
+
+<p>
+
+Not just your smile...
+
+Not just your beauty...
+
+But your kindness,
+
+your heart,
+
+and the little things that make you... you.
+
+</p>
+
+<button onclick="nextSlide()">
+Next ❤️
+</button>
+
+</div>
+</div>
+
+<!-- Slide 6 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🐈 Little Cat Message</h1>
+
+<p>
+
+Even this imaginary cat agrees...
+
+You're adorable. 🐾🩵
+
+And honestly,
+
+you deserve all the happiness in the world.
+
+</p>
+
+<button onclick="nextSlide()">
+Aww 🥹
+</button>
+
+</div>
+</div>
+
+<!-- Slide 7 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>😆 Important Question</h1>
+
+<p>
+
+Should I stop admiring you?
+
+</p>
+
+<button id="noBtn">
+Yes 😏
+</button>
+
+<button onclick="nextSlide()">
+Never 🩵
+</button>
+
+</div>
+</div>
+
+<!-- Slide 8 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🌹 Little Confession</h1>
+
+<p>
+
+I know I don't always say things perfectly.
+
+But I hope you know
+
+that I appreciate you more than words can explain.
+
+</p>
+
+<button onclick="nextSlide()">
+One Last Thing 💌
+</button>
+
+</div>
+</div>
+
+<!-- Slide 9 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🩵 Irha Awan 🩵</h1>
+
+<p>
+
+Not because you're perfect...
+
+But because you're you.
+
+Your smile,
+
+your kindness,
+
+your little habits,
+
+your way of making people feel comfortable...
+
+all of those things mean more than you probably realize.
+
+And honestly...
+
+I'm really grateful that life gave me the chance
+to know someone as wonderful as you.
+
+Thank you for being part of my world.
+
+❤️
+
+Yours,
+
+Ajvesh Mirza 🌹
+
+</p>
+
+</div>
+</div>
+
+<script>
+
+let slides=document.querySelectorAll(".slide");
+let current=0;
+
+function nextSlide(){
+
+slides[current].classList.remove("active");
+
+current++;
+
+if(current<slides.length){
+slides[current].classList.add("active");
+}
+
+}
+
+/* Running button */
+
+let noBtn=document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+noBtn.style.left=Math.random()*80+"vw";
+noBtn.style.top=Math.random()*80+"vh";
+
+});
+
+/* Floating hearts */
+
+setInterval(()=>{
+
+let heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML=["🩵","✨","🤍","🌸","💖"][Math.floor(Math.random()*5)];
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(18+Math.random()*20)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+},300);
+
+</script>
+
+</body>
+</html>
